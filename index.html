@@ -27,7 +27,7 @@ const map = new maplibregl.Map({
 map.on('load', () => {
   map.addSource('edu', {
     type: 'geojson',
-    data: './cambridge_edu.geojson'
+    data: 'cambridge_edu.geojson'
   });
 
   map.addLayer({
